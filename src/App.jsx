@@ -1497,6 +1497,170 @@ export default function QuestionComponent() {
         question: "Write a JavaScript program to add a click event listener to a button that increments and displays a counter every time the button is clicked."
       }
     ],
+    "mysql-basics": [
+      {
+        "type": "code",
+        "question": "Write an SQL query to display all columns from a table named Students."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display only the name and age columns from the Students table."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display all students whose age is greater than 18."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students whose marks are greater than 75."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students whose age is between 15 and 20 using the BETWEEN operator."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students who belong to either Delhi or Mumbai using the IN operator."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students whose names start with the letter 'A' using the LIKE operator."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students whose marks are not equal to 50."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students whose marks are greater than 60 AND whose age is less than 20."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display students who belong to Delhi OR have scored more than 90 marks."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display all students in descending order of their marks using ORDER BY."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display the first 5 records from the Students table using LIMIT."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to count the total number of students in the Students table using COUNT()."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the highest and lowest marks from the Students table using MAX() and MIN()."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to calculate the average marks of all students using AVG()."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to calculate the total marks of all students using SUM()."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display the number of students in each city using GROUP BY."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to calculate the average marks for each city using GROUP BY."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display only those cities where the average student marks are greater than 75 using GROUP BY and HAVING."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display departments having more than 5 students. Use COUNT(), GROUP BY, and HAVING."
+      }
+    ],
+    "python-basics-october": [
+      {
+        "type": "code",
+        "question": "Write a Python program to declare two variables, store two numbers in them, and print their sum."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take the user's name as input and print a greeting message using that name."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take two numbers as input and print their sum, difference, and product."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a number as input and check whether it is positive or negative using an if-else statement."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a number as input and check whether it is even or odd."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a student's marks as input and check whether the student has passed or failed. Consider 40 as the passing marks."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take two numbers as input and print the greater number using an if-else statement."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a person's age as input and check whether they are eligible to vote. Consider 18 as the minimum voting age."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a number as input and check whether it is positive, negative, or zero using if-elif-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take two numbers as input and print which number is greater. If both numbers are equal, print that they are equal."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a student's marks as input and display their grade using the following conditions: 90 and above = A, 75 to 89 = B, 50 to 74 = C, below 50 = D."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take the temperature as input and display whether the weather is Cold (below 20), Moderate (20 to 30), or Hot (above 30)."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a person's age as input and categorize them as Child (below 13), Teenager (13 to 19), or Adult (20 and above)."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take three numbers as input and print the greatest number using if-elif-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a number as input and check whether it is divisible by 5, divisible by 10, or neither."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take the total purchase amount as input. If the amount is above 5000, give a 20% discount. If it is above 2000, give a 10% discount. Otherwise, give no discount. Print the final amount."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take two numbers and an operator (+, -, *, /) as input. Use if-elif-else to perform the selected mathematical operation."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a student's marks in three subjects as input, calculate the total marks, and display whether the student has passed or failed. The student must score at least 35 in each subject to pass."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to take a person's salary as input and calculate a bonus. If the salary is above 50000, give a 10% bonus. If the salary is between 25000 and 50000 (inclusive), give a 5% bonus. Otherwise, give a 2% bonus. Display the bonus amount."
+      },
+      {
+        "type": "code",
+        "question": "Write a Python program to create a simple ticket pricing system. Take the user's age as input. If the age is below 5, the ticket is free. If the age is between 5 and 17, the ticket costs 100. If the age is between 18 and 59, the ticket costs 200. Otherwise, the ticket costs 150. Display the ticket price."
+      }
+    ],
     "python-dsdc-july": [
       {
         "type": "code",
@@ -1619,6 +1783,90 @@ export default function QuestionComponent() {
         "question": "Write a Python program to take the names and ages of three people as input, store them as dictionaries in a list, and print the name of the oldest person."
       }
     ],
+
+    "mysql-dics-september": [
+      {
+        "type": "code",
+        "question": "Write an SQL query to select all columns from the employees table."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to select only the name and salary columns from the employees table."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find employees whose salary is greater than 50000."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find employees who belong to the 'IT' department."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to sort employees by salary in descending order."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display the top 5 highest-paid employees."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to skip the first 5 employees and display the next 10 employees."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to count the total number of employees."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the average salary of all employees."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the maximum and minimum salary from the employees table."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to calculate the total salary paid to all employees."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to count the number of employees in each department using GROUP BY."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the average salary for each department using GROUP BY."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display departments having more than 5 employees using HAVING."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to display departments whose average salary is greater than 60000."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query using CASE WHEN to classify employees as 'High', 'Medium', or 'Low' salary based on their salary."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query using CASE WHEN to display 'Senior' when an employee's experience is 5 years or more, otherwise display 'Junior'."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the second-highest salary from the employees table."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to group employees by department and order the departments by their average salary in descending order."
+      },
+      {
+        "type": "code",
+        "question": "Write an SQL query to find the top 3 departments with the highest average salary, excluding departments with fewer than 3 employees."
+      }
+    ]
+    ,
 
     "css-dics-july": [
       {
@@ -3455,10 +3703,6 @@ export default function QuestionComponent() {
       }
     ],
 
-
-
-
-
     "python-basics-dsdc": [
       {
         type: "code",
@@ -3553,6 +3797,152 @@ export default function QuestionComponent() {
         question: "Write a C program to implement a menu-driven Employee Payroll Management System using structures and functions. Store employee ID, name, department, basic salary, and years of experience. Implement operations to add employees, display all employee records, search employees by ID, update employee details, and delete employee records. Calculate gross salary using allowances (HRA = 20% of basic salary, DA = 10% of basic salary) and deductions (PF = 12% of basic salary). Display the employee with the highest net salary, calculate the average salary of all employees, and display employees department-wise."
       }
     ],
+    "python-numpy-basics": [
+      {
+        type: "code",
+        question: "Write a Python program using a for loop to print all even numbers between 1 and 50."
+      },
+      {
+        type: "code",
+        question: "Write a Python program using a while loop to calculate the sum of the first 100 natural numbers."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to print the multiplication table of a given number using a for loop."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the factorial of a given number using a while loop."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given number is prime using loops and conditional statements."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to print all numbers between 1 and 100 that are divisible by both 3 and 5."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to count the number of vowels in a given string using a for loop and conditional statements."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the largest number in a list without using the built-in max() function."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to generate the Fibonacci sequence up to n terms using a loop."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to print a right-angled triangle pattern using nested for loops."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to create a one-dimensional array containing numbers from 1 to 20."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to create a 3×3 array of zeros, a 3×3 array of ones, and a 3×3 identity matrix."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to create an array of 10 equally spaced values between 0 and 100."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to filter all even numbers from a given array using Boolean indexing."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to extract all elements greater than 50 from a given array."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to replace all negative values in an array with zero using conditional filtering."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to calculate the square of every element in an array using vectorization without using loops."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to calculate the percentage of each value in an array relative to the total sum of all values."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to add two arrays element-wise using vectorized operations."
+      },
+      {
+        type: "code",
+        question: "Write a NumPy program to create a 5×5 array containing numbers from 1 to 25 and filter all values divisible by 3."
+      }
+    ],
+
+    "javascript-dics-basics-september": [
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to create a variable storing your name and print it to the console."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to create two variables storing numbers and print their sum using console.log()."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take the user's name using prompt() and print a greeting using console.log()."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a number using prompt() and print whether it is positive or negative."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a number using prompt() and check whether it is even or odd using if-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a person's age using prompt() and print whether they are eligible to vote."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take two numbers using prompt() and print the larger number using if-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a student's marks using prompt() and print 'Pass' if the marks are 40 or above, otherwise print 'Fail'."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take the user's age using prompt() and print whether they are a child, teenager, or adult using if-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a number using prompt() and check whether it is greater than, less than, or equal to 10."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take the temperature using prompt() and print 'Hot' if it is above 30, otherwise print 'Not Hot'."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a password using prompt() and check whether it matches a predefined password."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take two numbers using prompt() and print the smaller number using if-else."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a person's age using prompt() and print whether they can enter a movie rated for adults."
+      },
+      {
+        "type": "code",
+        "question": "Write a JavaScript program to take a number using prompt() and print 'Positive', 'Negative', or 'Zero' using if-else."
+      }
+    ]
+
 
   };
 
