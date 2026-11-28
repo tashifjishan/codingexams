@@ -3941,6 +3941,89 @@ export default function QuestionComponent() {
         "type": "code",
         "question": "Write a JavaScript program to take a number using prompt() and print 'Positive', 'Negative', or 'Zero' using if-else."
       }
+    ],
+
+    "python-da-dics-nov": [
+      {
+        type: "code",
+        question: "Write a Python program to find the largest and smallest numbers in a list without using the built-in max() and min() functions."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to count the frequency of each element in a list and store the results in a dictionary."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to separate even and odd numbers from a list into two different lists."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the second-largest distinct number in a list without using sorting functions."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to create a dictionary containing numbers from 1 to 10 as keys and their squares as values."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to count the number of vowels and consonants in a given string using loops and if/else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to remove duplicate elements from a list without using set()."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find all numbers in a list that are divisible by both 3 and 5."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to reverse a list without using the reverse() function or slicing."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the common elements between two lists and store them in a third list."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to create a dictionary of student names and marks, then display the names of students who scored above 75."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to calculate the factorial of a number using a loop and if/else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given number is prime or not."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the sum of all digits of a number using a while loop."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to merge two dictionaries. If a key exists in both dictionaries, add their values."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the product with the highest price from a dictionary containing product names and prices."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to move all zeros in a list to the end while maintaining the order of the other elements."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to create a dictionary containing the frequency of each character in a given string."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a list is a palindrome, meaning it reads the same forward and backward."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the key associated with the maximum value in a dictionary without using the max() function."
+      }
     ]
 
 
