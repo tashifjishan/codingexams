@@ -3453,7 +3453,106 @@ export default function QuestionComponent() {
         type: "code",
         question: "Write a NumPy program to calculate the percentage of each value in an array relative to the total sum of all values."
       }
-    ]
+    ],
+
+
+
+
+
+    "python-basics-dsdc": [
+      {
+        type: "code",
+        question: "Write a Python program to check whether a number is positive, negative, or zero using if-elif-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given number is even or odd using if-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the largest of two numbers using if-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to find the largest of three numbers using if-elif-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a person is eligible to vote. (Age must be 18 or above.)"
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given year is a leap year using if-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given character is a vowel or consonant using if-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to calculate a student's grade based on marks: A (90-100), B (80-89), C (70-79), D (60-69), and F (below 60)."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to check whether a given number is divisible by both 5 and 11 using if-else."
+      },
+      {
+        type: "code",
+        question: "Write a Python program to calculate a discount based on purchase amount: 20% discount if the amount is above 5000, 10% discount if it is above 2000, otherwise no discount."
+      }
+    ],
+    "mysql-intermediate-dsdc": [
+      {
+        type: "code",
+        question: "Write a MySQL query to find the top 3 highest-paid employees in each department using the DENSE_RANK() window function. Display employee_id, employee_name, department_id, salary, and department-wise rank."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to calculate the running total of sales for each customer, ordered by transaction_date. Display customer_id, transaction_date, sales_amount, and cumulative_sales using the SUM() window function."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to find employees whose salary is greater than the average salary of their respective departments. Use GROUP BY or window functions to calculate department-wise average salary."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to categorize employees into salary bands using CASE WHEN: 'High Salary' for salary >= 100000, 'Medium Salary' for salary between 50000 and 99999, and 'Low Salary' for salary below 50000. Display the number of employees in each category using GROUP BY."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to find the month-over-month percentage change in sales for each product using the LAG() window function. Display product_id, sales_month, current_month_sales, previous_month_sales, and percentage_change."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to identify duplicate email addresses in a users table using REGEXP pattern matching and GROUP BY. Consider email addresses case-insensitively and display only those email addresses that appear more than once."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to classify customer email addresses into 'Gmail', 'Yahoo', 'Outlook', and 'Other' categories using CASE WHEN and REGEXP. Then calculate the number of customers in each email category using GROUP BY."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to find the second-highest salary in each department using the DENSE_RANK() window function. Handle cases where multiple employees share the same salary and display all employees with the second-highest distinct salary."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to identify invalid phone numbers using REGEXP. A valid phone number must contain exactly 10 digits and must start with 6, 7, 8, or 9. Display the customer_id and phone_number of all invalid records."
+      },
+      {
+        type: "code",
+        question: "Write a MySQL query to analyze employee performance by department. Calculate each employee's salary rank using RANK(), department-wise average salary using AVG() OVER(), and classify employees as 'Above Average', 'Below Average', or 'Average' using CASE WHEN. Additionally, display the total number of employees in each department using COUNT() OVER()."
+      }
+    ],
+    "c-programming": [
+      {
+        type: "code",
+        question: "Write a C program to implement a menu-driven Library Management System using structures. Store book ID, title, author name, price, and availability status. Implement the following operations: add new books, display all books, search for a book by ID or title, issue a book, return a book, update book details, and display all currently available books. Also calculate the total number of books and the total value of books in the library."
+      },
+      {
+        type: "code",
+        question: "Write a C program to implement a menu-driven Employee Payroll Management System using structures and functions. Store employee ID, name, department, basic salary, and years of experience. Implement operations to add employees, display all employee records, search employees by ID, update employee details, and delete employee records. Calculate gross salary using allowances (HRA = 20% of basic salary, DA = 10% of basic salary) and deductions (PF = 12% of basic salary). Display the employee with the highest net salary, calculate the average salary of all employees, and display employees department-wise."
+      }
+    ],
 
   };
 
