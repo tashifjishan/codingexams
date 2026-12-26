@@ -3703,7 +3703,7 @@ export default function QuestionComponent() {
       }
     ],
 
-    "python-basics-d sdc": [
+    "python-basics-dsdc": [
       {
         type: "code",
         question: "Write a Python program to check whether a number is positive, negative, or zero using if-elif-else."
